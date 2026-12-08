@@ -60,6 +60,19 @@ export const en = {
       { title: "Act III - Resolution", description: "Show aftermath, new equilibrium, and the lasting effect of the journey." },
     ],
   },
+  five_act: {
+    name: "Five-Act Structure",
+    description:
+      "Five movements of classical drama: exposition, rising action, climax, falling action, and resolution. Each act is one phase. The shape comes from the Renaissance five-act play and from Gustav Freytag’s pyramid; the last phase is a resolution, tragic or comic depending on the story.",
+    author: "Classical dramatic form, widely taught through Shakespeare and Gustav Freytag’s Technique of the Drama (1863).",
+    phases: [
+      { title: "Act 1 - Exposition", description: "Establish the world, the protagonist, and the disturbance that makes a conflict unavoidable." },
+      { title: "Act 2 - Rising Action", description: "Complications tighten. The protagonist pursues a plan, opposition gathers, and the stakes become personal." },
+      { title: "Act 3 - Climax", description: "The turning point. A confrontation changes what is possible; after this, the story cannot return to its old course." },
+      { title: "Act 4 - Falling Action", description: "Consequences unfold. Alliances break, counterplots form, and the outcome begins to look inevitable." },
+      { title: "Act 5 - Resolution", description: "The conflict ends and a new order appears. In a tragedy the resolution is catastrophic; in a comedy it restores." },
+    ],
+  },
   save_the_cat: {
     name: "Save the Cat",
     description:

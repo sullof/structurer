@@ -26,6 +26,7 @@ Built-in structures include:
 - Hero's Journey
 - Hero with a Thousand Faces
 - Three-Act Structure
+- Five-Act Structure
 - Save the Cat
 - Story Circle
 - 7-Point Story Structure
@@ -40,6 +41,7 @@ Built-in demos are included as ready-to-study examples:
 - Hero with a Thousand Faces -> The Odyssey (plus Harry Potter as alternative mapping)
 - Three-Act Structure -> The Matrix Reloaded
 - Three-Act Structure -> Jurassic Park
+- Five-Act Structure -> Hamlet
 - Save the Cat -> Blade Runner
 - Save the Cat -> The Matrix Revolutions
 - Story Circle -> Finding Nemo

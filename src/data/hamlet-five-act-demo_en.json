@@ -1,0 +1,41 @@
+{
+  "demoId": "hamlet-five-act-demo",
+  "title": "Hamlet",
+  "structure": "Five-Act Structure",
+  "notes": [
+    { "kind": "plot", "column": 0, "order": 0, "text": "Night on the battlements of Elsinore. A ghost in the dead king's armor walks the walls. Horatio recognizes the late King Hamlet and agrees to tell the prince." },
+    { "kind": "character", "column": 0, "order": 1, "text": "Hamlet comes home from Wittenberg to a court that has already moved on. His father is dead, his mother has married his uncle, and the uncle is king. Grief is his ordinary world; disgust is the lens.", "characterName": "Hamlet", "archetype": "hero" },
+    { "kind": "character", "column": 0, "order": 2, "text": "Claudius opens by folding a funeral and a wedding into one smooth speech. He is competent, public, and already in possession of the crown, the queen, and the version of events the court will repeat.", "characterName": "Claudius", "archetype": "shadow" },
+    { "kind": "location", "column": 0, "order": 3, "text": "Elsinore is a cold, watched court. Everyone reports on everyone else. The battlements are the only place a truth can appear, and it appears as a ghost." },
+    { "kind": "plot", "column": 0, "order": 4, "text": "The ghost tells Hamlet that Claudius poured poison in the king's ear while he slept, and demands revenge. The exposition ends with a task the prince swears to perform and does not yet know how to begin." },
+    { "kind": "character", "column": 0, "order": 5, "text": "Horatio is the one witness Hamlet trusts. He sees the ghost, keeps the secret, and will still be alive when everyone else in this act's bargain is dead. The story needs someone who can tell it straight.", "characterName": "Horatio", "archetype": "ally" },
+    { "kind": "theme", "column": 0, "order": 6, "text": "The act states the dramatic question: can Hamlet act on a truth that only he and a ghost possess, inside a court that rewards the man who murdered for it?" },
+
+    { "kind": "plot", "column": 1, "order": 0, "text": "Hamlet puts on an antic disposition. Polonius reads the madness as love for Ophelia. Claudius, less sentimental, sets Rosencrantz and Guildenstern to spy on him. The court becomes a net of watchers." },
+    { "kind": "character", "column": 1, "order": 1, "text": "Polonius manages the rising action as a busy statesman. He coaches Ophelia, tests his son from a distance, and offers the king a theory of Hamlet that is tidy and wrong. His confidence is the trap he will die in.", "characterName": "Polonius", "archetype": "guardian" },
+    { "kind": "character", "column": 1, "order": 2, "text": "Ophelia obeys her father, returns Hamlet's letters, and is told to be absent from him. She is used as bait. Her part in the rising action is to stand where a revenge that is not hers can reach her.", "characterName": "Ophelia", "archetype": "ally" },
+    { "kind": "plot", "column": 1, "order": 3, "text": "The players arrive. Hamlet asks them for The Murder of Gonzago, with lines he will add: a king poisoned through the ear. The rising action is a plan. He will test the ghost before he kills." },
+    { "kind": "theme", "column": 1, "order": 4, "text": "Delay is the engine of this act, not a hole in the plot. A private ghost is not enough to damn a king. Hamlet spends the rising action building a public proof." },
+
+    { "kind": "plot", "column": 2, "order": 0, "text": "Before the court, the players perform the poisoning. Claudius rises and calls for light. Hamlet has his proof: the ghost told the truth, and the king has just confessed it with his body." },
+    { "kind": "theme", "column": 2, "order": 1, "text": "In this five-act reading the climax is here, not in the final duel. The Mousetrap changes what is possible. Claudius knows that Hamlet knows, and Hamlet knows that he knows. The old secrecy is over." },
+    { "kind": "plot", "column": 2, "order": 2, "text": "Hamlet finds Claudius praying and does not kill him, unwilling to send a repentant king to heaven. The turning point includes the refusal. The chance is real, and he walks past it." },
+    { "kind": "plot", "column": 2, "order": 3, "text": "In Gertrude's closet Hamlet kills Polonius, hidden behind the arras. The secret revenge becomes a corpse. The ghost appears to Hamlet alone; Gertrude sees an empty room and a son who has drawn blood." },
+    { "kind": "character", "column": 2, "order": 4, "text": "Gertrude is the prize Claudius took and the mother Hamlet cannot sort from the crime. In the closet she is asked to choose what she knows. She sees her son's madness more clearly than she sees the ghost.", "characterName": "Gertrude", "archetype": "shapeshifter" },
+    { "kind": "detail", "column": 2, "order": 5, "text": "After Polonius falls, Hamlet is no longer only a grieving son with a suspicion. He has killed a councillor. Claudius now has a public reason to be rid of him." },
+
+    { "kind": "plot", "column": 3, "order": 0, "text": "Claudius sends Hamlet to England with Rosencrantz and Guildenstern and a letter ordering his death. Hamlet finds the letter, rewrites it, and the two courtiers sail on to die in his place. He returns alive, and the king's plan has already failed once." },
+    { "kind": "character", "column": 3, "order": 1, "text": "Laertes comes back from France to a dead father and a mad sister. His grief is honest. Claudius turns it into a weapon and aims it at Hamlet, so the son who acts quickly becomes the instrument of the son who waited.", "characterName": "Laertes", "archetype": "shadow" },
+    { "kind": "plot", "column": 3, "order": 2, "text": "Ophelia drowns. The court can call it an accident; the play lets a crueller telling stand beside it. Her death gives Laertes a second reason and gives Claudius a funeral he can use." },
+    { "kind": "plot", "column": 3, "order": 3, "text": "Claudius and Laertes agree on a fencing match. The foil will be unbated and poisoned. A cup of wine will be poisoned too, in case the sword misses. The ending is assembled in plain sight." },
+    { "kind": "theme", "column": 3, "order": 4, "text": "Falling action is not a quiet descent. It is the part of the pyramid where every counterforce gets a plan. By the end of the act, Hamlet's death has been scheduled." },
+
+    { "kind": "plot", "column": 4, "order": 0, "text": "In the graveyard Hamlet holds Yorick's skull, then learns the grave is Ophelia's. He and Laertes fight among the mourners. The private man and the public prince collide before the match has even been offered." },
+    { "kind": "plot", "column": 4, "order": 1, "text": "Hamlet tells Horatio he will accept the king's wager, and that a providence shapes the ends he cannot whittle himself. He goes in expecting foul play and refusing to postpone the meeting." },
+    { "kind": "plot", "column": 4, "order": 2, "text": "Laertes wounds Hamlet with the poisoned foil. In the scuffle they exchange swords, and Hamlet wounds Laertes. Gertrude drinks the cup meant for her son. Laertes confesses. Hamlet kills Claudius, asks Horatio to tell what happened, and dies." },
+    { "kind": "character", "column": 4, "order": 3, "text": "Hamlet completes the task the ghost set and is destroyed by it. He acts, at last, inside a trap he did not design. Revenge and the king's exposure arrive together, too late for Ophelia, Polonius, Gertrude, and himself.", "characterName": "Hamlet", "archetype": "hero" },
+    { "kind": "character", "column": 4, "order": 4, "text": "Horatio survives because Hamlet forbids him the rest of the poison. His part in the resolution is to remain. The story will be told, and not by the winner.", "characterName": "Horatio", "archetype": "ally" },
+    { "kind": "plot", "column": 4, "order": 5, "text": "Fortinbras arrives to a court of corpses and takes the crown Hamlet gave him with his dying voice. The new order is real. It is built on the extinction of the old one." },
+    { "kind": "theme", "column": 4, "order": 6, "text": "The phase is called resolution, not catastrophe, so the same column can close a comedy or an open ending. In Hamlet the resolution happens to be catastrophic: the conflict ends, and the cost is the cast." }
+  ]
+}
