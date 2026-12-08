@@ -20,6 +20,7 @@ export const DEMO_IDS = [
   "odyssey-hero-thousand-faces-demo",
   "harry-potter-hero-thousand-faces-demo",
   "jurassic-park-three-act-demo",
+  "hamlet-five-act-demo",
   "blade-runner-save-the-cat-demo",
   "finding-nemo-story-circle-demo",
   "the-hunger-games-seven-point-demo",

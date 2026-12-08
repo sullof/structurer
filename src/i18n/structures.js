@@ -62,6 +62,19 @@ const it = {
       { title: "Atto III - Risoluzione", description: "Mostra il dopo, il nuovo equilibrio e l’effetto duraturo del viaggio." },
     ],
   },
+  five_act: {
+    name: "Struttura in cinque atti",
+    description:
+      "Cinque movimenti del dramma classico: esposizione, azione ascendente, climax, azione discendente e risoluzione. Ogni atto è una fase. La forma viene dal teatro rinascimentale in cinque atti e dalla piramide di Gustav Freytag; l’ultima fase è una risoluzione, tragica o comica a seconda della storia.",
+    author: "Forma drammatica classica, molto insegnata attraverso Shakespeare e Die Technik des Dramas di Gustav Freytag (1863).",
+    phases: [
+      { title: "Atto 1 - Esposizione", description: "Stabilisci il mondo, il protagonista e il turbamento che rende il conflitto inevitabile." },
+      { title: "Atto 2 - Azione ascendente", description: "Le complicazioni si stringono. Il protagonista segue un piano, l’opposizione si raduna e la posta diventa personale." },
+      { title: "Atto 3 - Climax", description: "La svolta. Un confronto cambia ciò che è possibile; da qui la storia non può tornare al corso di prima." },
+      { title: "Atto 4 - Azione discendente", description: "Si svolgono le conseguenze. Le alleanze si rompono, nascono controtrame e l’esito comincia a sembrare inevitabile." },
+      { title: "Atto 5 - Risoluzione", description: "Il conflitto si chiude e compare un ordine nuovo. In una tragedia la risoluzione è catastrofica; in una commedia ristabilisce." },
+    ],
+  },
   save_the_cat: {
     name: "Save the Cat",
     description:
@@ -231,6 +244,19 @@ const es = {
       { title: "Acto II - Entrada al acto III", description: "Una decisión firme compromete al protagonista con el enfrentamiento final." },
       { title: "Acto III - Clímax", description: "El conflicto central se resuelve en la acción y en el movimiento que define al protagonista." },
       { title: "Acto III - Resolución", description: "Muestra el después, el nuevo equilibrio y el efecto duradero del viaje." },
+    ],
+  },
+  five_act: {
+    name: "Estructura en cinco actos",
+    description:
+      "Cinco movimientos del drama clásico: exposición, acción ascendente, clímax, acción descendente y resolución. Cada acto es una fase. La forma viene del teatro renacentista en cinco actos y de la pirámide de Gustav Freytag; la última fase es una resolución, trágica o cómica según la historia.",
+    author: "Forma dramática clásica, muy enseñada a través de Shakespeare y Die Technik des Dramas de Gustav Freytag (1863).",
+    phases: [
+      { title: "Acto 1 - Exposición", description: "Establece el mundo, el protagonista y la perturbación que hace inevitable el conflicto." },
+      { title: "Acto 2 - Acción ascendente", description: "Las complicaciones se aprietan. El protagonista sigue un plan, la oposición se reúne y la apuesta se vuelve personal." },
+      { title: "Acto 3 - Clímax", description: "El giro. Un careo cambia lo que es posible; desde aquí la historia no puede volver a su curso anterior." },
+      { title: "Acto 4 - Acción descendente", description: "Se despliegan las consecuencias. Las alianzas se rompen, nacen contratramas y el desenlace empieza a parecer inevitable." },
+      { title: "Acto 5 - Resolución", description: "El conflicto termina y aparece un orden nuevo. En una tragedia la resolución es catastrófica; en una comedia restaura." },
     ],
   },
   save_the_cat: {
