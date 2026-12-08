@@ -3,6 +3,8 @@ source .env
 docker stop $STRUCTURER_APP_NAME 2>/dev/null || true
 docker rm $STRUCTURER_APP_NAME 2>/dev/null || true
 
+npm run build
+
 docker run --name $STRUCTURER_APP_NAME \
   -p 8055 \
   --restart unless-stopped \
