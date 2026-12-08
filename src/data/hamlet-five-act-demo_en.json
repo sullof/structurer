@@ -18,8 +18,8 @@
     { "kind": "theme", "column": 1, "order": 4, "text": "Delay is the engine of this act, not a hole in the plot. A private ghost is not enough to damn a king. Hamlet spends the rising action building a public proof." },
 
     { "kind": "plot", "column": 2, "order": 0, "text": "Before the court, the players perform the poisoning. Claudius rises and calls for light. Hamlet has his proof: the ghost told the truth, and the king has just confessed it with his body." },
-    { "kind": "theme", "column": 2, "order": 1, "text": "In this five-act reading the climax is here, not in the final duel. The Mousetrap changes what is possible. Claudius knows that Hamlet knows, and Hamlet knows that he knows. The old secrecy is over." },
-    { "kind": "plot", "column": 2, "order": 2, "text": "Hamlet finds Claudius praying and does not kill him, unwilling to send a repentant king to heaven. The turning point includes the refusal. The chance is real, and he walks past it." },
+    { "kind": "theme", "column": 2, "order": 1, "text": "The Mousetrap changes what is possible. Claudius knows that Hamlet knows, and Hamlet knows that he knows. The old secrecy is over." },
+    { "kind": "plot", "column": 2, "order": 2, "text": "Hamlet finds Claudius praying and does not kill him, unwilling to send a repentant king to heaven. The chance is real, and he walks past it." },
     { "kind": "plot", "column": 2, "order": 3, "text": "In Gertrude's closet Hamlet kills Polonius, hidden behind the arras. The secret revenge becomes a corpse. The ghost appears to Hamlet alone; Gertrude sees an empty room and a son who has drawn blood." },
     { "kind": "character", "column": 2, "order": 4, "text": "Gertrude is the prize Claudius took and the mother Hamlet cannot sort from the crime. In the closet she is asked to choose what she knows. She sees her son's madness more clearly than she sees the ghost.", "characterName": "Gertrude", "archetype": "shapeshifter" },
     { "kind": "detail", "column": 2, "order": 5, "text": "After Polonius falls, Hamlet is no longer only a grieving son with a suspicion. He has killed a councillor. Claudius now has a public reason to be rid of him." },
@@ -36,6 +36,6 @@
     { "kind": "character", "column": 4, "order": 3, "text": "Hamlet completes the task the ghost set and is destroyed by it. He acts, at last, inside a trap he did not design. Revenge and the king's exposure arrive together, too late for Ophelia, Polonius, Gertrude, and himself.", "characterName": "Hamlet", "archetype": "hero" },
     { "kind": "character", "column": 4, "order": 4, "text": "Horatio survives because Hamlet forbids him the rest of the poison. His part in the resolution is to remain. The story will be told, and not by the winner.", "characterName": "Horatio", "archetype": "ally" },
     { "kind": "plot", "column": 4, "order": 5, "text": "Fortinbras arrives to a court of corpses and takes the crown Hamlet gave him with his dying voice. The new order is real. It is built on the extinction of the old one." },
-    { "kind": "theme", "column": 4, "order": 6, "text": "The phase is called resolution, not catastrophe, so the same column can close a comedy or an open ending. In Hamlet the resolution happens to be catastrophic: the conflict ends, and the cost is the cast." }
+    { "kind": "theme", "column": 4, "order": 6, "text": "Revenge and the truth arrive together, and too late. The ending does not restore Elsinore: it empties it. What Hamlet owed the ghost is paid in the same moment that costs him his mother, Laertes, and his own life." }
   ]
 }

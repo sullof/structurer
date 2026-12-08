@@ -18,8 +18,8 @@
     { "kind": "theme", "column": 1, "order": 4, "text": "L’indugio è il motore di questo atto, non un buco nella trama. Un fantasma privato non basta a dannare un re. Amleto spende l’azione ascendente a costruire una prova pubblica." },
 
     { "kind": "plot", "column": 2, "order": 0, "text": "Davanti alla corte, i commedianti recitano l’avvelenamento. Claudio si alza e chiede luce. Amleto ha la sua prova: il fantasma ha detto la verità, e il re l’ha appena confessata con il corpo." },
-    { "kind": "theme", "column": 2, "order": 1, "text": "In questa lettura a cinque atti il climax è qui, non nel duello finale. La trappola per topi cambia ciò che è possibile. Claudio sa che Amleto sa, e Amleto sa che lui lo sa. Il vecchio segreto è finito." },
-    { "kind": "plot", "column": 2, "order": 2, "text": "Amleto trova Claudio in preghiera e non lo uccide, perché non vuole mandare in cielo un re pentito. La svolta include il rifiuto. L’occasione è vera, e lui ci passa accanto." },
+    { "kind": "theme", "column": 2, "order": 1, "text": "La trappola per topi cambia ciò che è possibile. Claudio sa che Amleto sa, e Amleto sa che lui lo sa. Il vecchio segreto è finito." },
+    { "kind": "plot", "column": 2, "order": 2, "text": "Amleto trova Claudio in preghiera e non lo uccide, perché non vuole mandare in cielo un re pentito. L’occasione è vera, e lui ci passa accanto." },
     { "kind": "plot", "column": 2, "order": 3, "text": "Nella camera di Gertrude, Amleto uccide Polonio, nascosto dietro l’arazzo. La vendetta segreta diventa un cadavere. Il fantasma appare solo ad Amleto; Gertrude vede una stanza vuota e un figlio che ha sparso sangue." },
     { "kind": "character", "column": 2, "order": 4, "text": "Gertrude è il premio che Claudio si è preso e la madre che Amleto non riesce a separare dal delitto. Nella camera le si chiede di scegliere che cosa sa. Vede la follia del figlio più chiaramente di quanto veda il fantasma.", "characterName": "Gertrude", "archetype": "shapeshifter" },
     { "kind": "detail", "column": 2, "order": 5, "text": "Dopo la caduta di Polonio, Amleto non è più solo un figlio in lutto con un sospetto. Ha ucciso un consigliere. Claudio ha ora una ragione pubblica per liberarsi di lui." },
@@ -36,6 +36,6 @@
     { "kind": "character", "column": 4, "order": 3, "text": "Amleto compie il compito che gli ha dato il fantasma e ne viene distrutto. Agisce, finalmente, dentro una trappola che non ha progettato. La vendetta e lo smascheramento del re arrivano insieme, troppo tardi per Ofelia, Polonio, Gertrude e lui stesso.", "characterName": "Amleto", "archetype": "hero" },
     { "kind": "character", "column": 4, "order": 4, "text": "Orazio sopravvive perché Amleto gli vieta il resto del veleno. La sua parte nella risoluzione è restare. La storia verrà raccontata, e non da chi ha vinto.", "characterName": "Orazio", "archetype": "ally" },
     { "kind": "plot", "column": 4, "order": 5, "text": "Fortebraccio arriva in una corte di cadaveri e prende la corona che Amleto gli ha dato con la voce morente. L’ordine nuovo è reale. È costruito sull’estinzione di quello vecchio." },
-    { "kind": "theme", "column": 4, "order": 6, "text": "La fase si chiama risoluzione, non catastrofe, così la stessa colonna può chiudere una commedia o un finale aperto. Nell’Amleto la risoluzione è, di fatto, catastrofica: il conflitto finisce, e il costo è il cast." }
+    { "kind": "theme", "column": 4, "order": 6, "text": "Vendetta e verità arrivano insieme, e troppo tardi. Il finale non restaura Elsinore: la svuota. Ciò che Amleto doveva al fantasma viene pagato nello stesso momento in cui gli costa la madre, Laerte e la vita." }
   ]
 }

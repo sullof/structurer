@@ -18,8 +18,8 @@
     { "kind": "theme", "column": 1, "order": 4, "text": "La demora es el motor de este acto, no un hueco en la trama. Un fantasma privado no basta para condenar a un rey. Hamlet gasta la acción ascendente en construir una prueba pública." },
 
     { "kind": "plot", "column": 2, "order": 0, "text": "Ante la corte, los cómicos representan el envenenamiento. Claudio se levanta y pide luz. Hamlet tiene su prueba: el fantasma dijo la verdad, y el rey acaba de confesarla con el cuerpo." },
-    { "kind": "theme", "column": 2, "order": 1, "text": "En esta lectura de cinco actos el clímax está aquí, no en el duelo final. La ratonera cambia lo que es posible. Claudio sabe que Hamlet sabe, y Hamlet sabe que él lo sabe. El secreto viejo se ha acabado." },
-    { "kind": "plot", "column": 2, "order": 2, "text": "Hamlet encuentra a Claudio rezando y no lo mata, porque no quiere enviar al cielo a un rey arrepentido. El giro incluye la negativa. La ocasión es real, y él pasa de largo." },
+    { "kind": "theme", "column": 2, "order": 1, "text": "La ratonera cambia lo que es posible. Claudio sabe que Hamlet sabe, y Hamlet sabe que él lo sabe. El secreto viejo se ha acabado." },
+    { "kind": "plot", "column": 2, "order": 2, "text": "Hamlet encuentra a Claudio rezando y no lo mata, porque no quiere enviar al cielo a un rey arrepentido. La ocasión es real, y él pasa de largo." },
     { "kind": "plot", "column": 2, "order": 3, "text": "En la alcoba de Gertrudis, Hamlet mata a Polonio, escondido detrás del tapiz. La venganza secreta se vuelve un cadáver. El fantasma se aparece solo a Hamlet; Gertrudis ve una habitación vacía y un hijo que ha derramado sangre." },
     { "kind": "character", "column": 2, "order": 4, "text": "Gertrudis es el premio que Claudio se llevó y la madre que Hamlet no logra separar del crimen. En la alcoba se le pide que elija lo que sabe. Ve la locura de su hijo con más claridad que al fantasma.", "characterName": "Gertrudis", "archetype": "shapeshifter" },
     { "kind": "detail", "column": 2, "order": 5, "text": "Después de la caída de Polonio, Hamlet ya no es solo un hijo en duelo con una sospecha. Ha matado a un consejero. Claudio tiene ahora una razón pública para deshacerse de él." },
@@ -36,6 +36,6 @@
     { "kind": "character", "column": 4, "order": 3, "text": "Hamlet cumple la tarea que le puso el fantasma y queda destruido por ella. Actúa, por fin, dentro de una trampa que no diseñó. La venganza y el desenmascaramiento del rey llegan juntos, demasiado tarde para Ofelia, Polonio, Gertrudis y él mismo.", "characterName": "Hamlet", "archetype": "hero" },
     { "kind": "character", "column": 4, "order": 4, "text": "Horacio sobrevive porque Hamlet le prohíbe el resto del veneno. Su parte en la resolución es quedarse. La historia se contará, y no la contará quien haya ganado.", "characterName": "Horacio", "archetype": "ally" },
     { "kind": "plot", "column": 4, "order": 5, "text": "Fortinbrás llega a una corte de cadáveres y toma la corona que Hamlet le dio con la voz moribunda. El orden nuevo es real. Está construido sobre la extinción del viejo." },
-    { "kind": "theme", "column": 4, "order": 6, "text": "La fase se llama resolución, no catástrofe, para que la misma columna pueda cerrar una comedia o un final abierto. En Hamlet la resolución resulta catastrófica: el conflicto termina, y el coste es el reparto." }
+    { "kind": "theme", "column": 4, "order": 6, "text": "La venganza y la verdad llegan juntas, y demasiado tarde. El final no restaura Elsinor: lo vacía. Lo que Hamlet debía al fantasma se paga en el mismo momento en que le cuesta su madre, Laertes y la vida." }
   ]
 }
